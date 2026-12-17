@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "surelog": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/surelog-mcp-launch",
+      "args": []
+    }
+  }
+}

@@ -1,0 +1,10 @@
+#!/bin/sh
+# Starts surelog-mcp over stdio.
+# Looks for it in $SURELOG_MCP (the binary), then $SURELOG_HOME/build/bin, then PATH.
+if [ -n "$SURELOG_MCP" ] && [ -x "$SURELOG_MCP" ]; then exec "$SURELOG_MCP" "$@"; fi
+if [ -n "$SURELOG_HOME" ] && [ -x "$SURELOG_HOME/build/bin/surelog-mcp" ]; then
+  exec "$SURELOG_HOME/build/bin/surelog-mcp" "$@"
+fi
+if command -v surelog-mcp >/dev/null 2>&1; then exec surelog-mcp "$@"; fi
+echo "surelog-mcp not found: build Surelog (https://github.com/chipsalliance/Surelog) and put build/bin on PATH, or set SURELOG_HOME to the Surelog checkout, or SURELOG_MCP to the binary." >&2
+exit 1

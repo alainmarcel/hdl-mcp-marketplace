@@ -1,0 +1,10 @@
+{
+  "name": "surelog",
+  "version": "0.1.0",
+  "description": "Surelog MCP server (surelog-mcp): source-level view of SystemVerilog, VHDL and mixed designs.",
+  "author": { "name": "Alain Dargelas" },
+  "homepage": "https://github.com/chipsalliance/Surelog/blob/master/docs/mcp.md",
+  "repository": "https://github.com/chipsalliance/Surelog",
+  "license": "Apache-2.0",
+  "keywords": ["systemverilog", "vhdl", "surelog", "uhdm"]
+}

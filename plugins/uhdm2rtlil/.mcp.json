@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uhdm2rtlil": {
+      "command": "${CLAUDE_PLUGIN_ROOT}/scripts/uhdm2rtlil-mcp-launch",
+      "args": []
+    }
+  }
+}

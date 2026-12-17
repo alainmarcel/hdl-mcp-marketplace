@@ -1,0 +1,16 @@
+#!/bin/sh
+# Starts yosys -q -m mcp.so -p "mcp_serve $UHDM2RTLIL_MCP_OPTS" over stdio.
+# Finds the uhdm2rtlil checkout in $UHDM2RTLIL_HOME (default: ~/uhdm2rtlil):
+#   yosys:  $UHDM2RTLIL_HOME/out/current/bin/yosys, else yosys on PATH
+#   plugin: $UHDM2RTLIL_HOME/build/mcp.so
+# Extra mcp_serve options (e.g. "-allow-run -workdir /scratch") go in $UHDM2RTLIL_MCP_OPTS.
+H="${UHDM2RTLIL_HOME:-$HOME/uhdm2rtlil}"
+SO="$H/build/mcp.so"
+if [ ! -f "$SO" ]; then
+  echo "mcp.so not found at $SO: build uhdm2rtlil (https://github.com/chipsalliance/uhdm2rtlil, 'make') and set UHDM2RTLIL_HOME to the checkout." >&2
+  exit 1
+fi
+Y="$H/out/current/bin/yosys"
+[ -x "$Y" ] || Y="$(command -v yosys)"
+if [ -z "$Y" ]; then echo "yosys not found (looked in $H/out/current/bin and PATH)." >&2; exit 1; fi
+exec "$Y" -q -m "$SO" -p "mcp_serve $UHDM2RTLIL_MCP_OPTS"

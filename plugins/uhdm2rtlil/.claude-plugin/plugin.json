@@ -1,0 +1,10 @@
+{
+  "name": "uhdm2rtlil",
+  "version": "0.1.0",
+  "description": "uhdm2rtlil MCP server (yosys mcp_serve): netlist view, checkrtl, formal queries and simulation of SystemVerilog, VHDL and mixed designs.",
+  "author": { "name": "Alain Dargelas" },
+  "homepage": "https://github.com/chipsalliance/uhdm2rtlil/blob/main/docs/mcp.md",
+  "repository": "https://github.com/chipsalliance/uhdm2rtlil",
+  "license": "Apache-2.0",
+  "keywords": ["yosys", "rtlil", "netlist", "checkrtl", "cdc"]
+}

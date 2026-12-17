@@ -1,0 +1,30 @@
+{
+  "name": "hdl-mcp",
+  "owner": { "name": "Alain Dargelas", "url": "https://github.com/alaindargelas" },
+  "metadata": {
+    "description": "MCP servers for hardware designs: Surelog (SystemVerilog/VHDL source and elaboration) and uhdm2rtlil (Yosys netlist, checkrtl, formal, simulation).",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "surelog",
+      "source": "./plugins/surelog",
+      "description": "surelog-mcp: compile SystemVerilog, VHDL or mixed designs with Surelog and query the elaborated UHDM design: hierarchy, parameters, connections, declarations, drivers and loads, with source spans; preview and apply edits, recompile.",
+      "category": "development",
+      "keywords": ["systemverilog", "vhdl", "hdl", "eda", "surelog", "uhdm"],
+      "homepage": "https://github.com/chipsalliance/Surelog/blob/master/docs/mcp.md",
+      "repository": "https://github.com/chipsalliance/Surelog",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "uhdm2rtlil",
+      "source": "./plugins/uhdm2rtlil",
+      "description": "mcp_serve: read a design through Surelog and read_uhdm into Yosys, run the checkrtl checker, and query the netlist: modules, ports, instances, cones, drivers and loads, clocks, resets, flops, memories, small formal queries, simulation and waveforms.",
+      "category": "development",
+      "keywords": ["systemverilog", "vhdl", "yosys", "rtlil", "netlist", "lint", "cdc", "formal"],
+      "homepage": "https://github.com/chipsalliance/uhdm2rtlil/blob/main/docs/mcp.md",
+      "repository": "https://github.com/chipsalliance/uhdm2rtlil",
+      "license": "Apache-2.0"
+    }
+  ]
+}
