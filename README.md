@@ -19,7 +19,7 @@ Set these variables in the environment Claude Code starts from.
 ## Install
 
 ```bash
-claude plugin marketplace add alaindargelas/hdl-mcp-marketplace
+claude plugin marketplace add alainmarcel/hdl-mcp-marketplace
 claude plugin install surelog@hdl-mcp
 claude plugin install uhdm2rtlil@hdl-mcp
 ```
