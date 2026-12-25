@@ -2,7 +2,7 @@
   "name": "hdl-mcp",
   "owner": { "name": "Alain Dargelas", "url": "https://github.com/alaindargelas" },
   "metadata": {
-    "description": "MCP servers for hardware designs: Surelog (SystemVerilog/VHDL source and elaboration) and uhdm2rtlil (Yosys netlist, checkrtl, formal, simulation).",
+    "description": "Plugins for hardware designs: the Surelog (SystemVerilog/VHDL source and elaboration) and uhdm2rtlil (Yosys netlist, checkrtl, formal, simulation) MCP servers, and a UHDM usage skill.",
     "version": "0.1.0"
   },
   "plugins": [
@@ -24,6 +24,16 @@
       "keywords": ["systemverilog", "vhdl", "yosys", "rtlil", "netlist", "lint", "cdc", "formal"],
       "homepage": "https://github.com/chipsalliance/uhdm2rtlil/blob/main/docs/mcp.md",
       "repository": "https://github.com/chipsalliance/uhdm2rtlil",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "uhdm",
+      "source": "./plugins/uhdm",
+      "description": "uhdm-usage skill: read and write .uhdm databases with the UHDM C++ API: Serializer Restore/Save, folded vs elaborated trees, C++ accessors, VPI and listeners, any_cast/UhdmType, ExprEval, elaboration, clone_tree, the uhdm-dump/hier/cmp/lint tools, and changing model/*.yaml. No MCP server.",
+      "category": "development",
+      "keywords": ["uhdm", "systemverilog", "vhdl", "vpi", "capnproto", "hdl"],
+      "homepage": "https://github.com/chipsalliance/UHDM/blob/master/docs/class_hierarchy.md",
+      "repository": "https://github.com/chipsalliance/UHDM",
       "license": "Apache-2.0"
     }
   ]

@@ -1,0 +1,10 @@
+{
+  "name": "uhdm",
+  "version": "0.1.0",
+  "description": "uhdm-usage skill: how to use UHDM from C++ (load/save .uhdm, navigate, cast, fold constants, elaborate, the util tools, change the model).",
+  "author": { "name": "Alain Dargelas" },
+  "homepage": "https://github.com/chipsalliance/UHDM/blob/master/docs/class_hierarchy.md",
+  "repository": "https://github.com/chipsalliance/UHDM",
+  "license": "Apache-2.0",
+  "keywords": ["uhdm", "systemverilog", "vhdl", "vpi", "capnproto"]
+}
