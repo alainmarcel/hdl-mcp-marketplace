@@ -1,10 +1,10 @@
 # hdl-mcp: Claude Code plugins for hardware designs
 
-A [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugins/create-marketplace.md) with three plugins. `surelog` and `uhdm2rtlil` each start a local stdio MCP server and add a skill that tells Claude when and how to use it. `uhdm` adds a skill only.
+A [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugins/create-marketplace.md) with three plugins. `surelog` and `uhdm2rtlil` each start a local stdio MCP server and add a skill that tells Claude when and how to use it; `surelog` also adds `surelog-internals`, for working on Surelog's own code. `uhdm` adds a skill only.
 
 | plugin | server | what it gives |
 |---|---|---|
-| `surelog` | [`surelog-mcp`](https://github.com/chipsalliance/Surelog/blob/master/docs/mcp.md) | source view: hierarchy, parameters, connections, declarations, drivers/loads with source spans; preview/apply edits, recompile |
+| `surelog` | [`surelog-mcp`](https://github.com/chipsalliance/Surelog/blob/master/docs/mcp.md) | source view: hierarchy, parameters, connections, declarations, drivers/loads with source spans; preview/apply edits, recompile. Skill `surelog-internals`: Surelog's C++ pipeline, where to look for a symptom, debugging, the regression ([llms.txt](https://github.com/chipsalliance/Surelog/blob/master/llms.txt)) |
 | `uhdm2rtlil` | [`yosys mcp_serve`](https://github.com/chipsalliance/uhdm2rtlil/blob/main/docs/mcp.md) | netlist view: cones, drivers/loads, clocks, resets, flops, memories; checkrtl lint/CDC/RDC; formal queries; simulation and waveforms |
 | `uhdm` | none (skill only) | `uhdm-usage`: the UHDM C++ API: load/save .uhdm, navigate, cast, ExprEval, elaboration, the util tools, model changes ([class reference](https://github.com/chipsalliance/UHDM/blob/master/docs/class_hierarchy.md)) |
 

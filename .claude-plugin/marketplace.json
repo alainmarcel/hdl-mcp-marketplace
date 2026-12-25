@@ -9,7 +9,7 @@
     {
       "name": "surelog",
       "source": "./plugins/surelog",
-      "description": "surelog-mcp: compile SystemVerilog, VHDL or mixed designs with Surelog and query the elaborated UHDM design: hierarchy, parameters, connections, declarations, drivers and loads, with source spans; preview and apply edits, recompile.",
+      "description": "surelog-mcp: compile SystemVerilog, VHDL or mixed designs with Surelog and query the elaborated UHDM design: hierarchy, parameters, connections, declarations, drivers and loads, with source spans; preview and apply edits, recompile. Plus the surelog-internals skill: Surelog's pipeline, where to look for a symptom, debugging and the regression.",
       "category": "development",
       "keywords": ["systemverilog", "vhdl", "hdl", "eda", "surelog", "uhdm"],
       "homepage": "https://github.com/chipsalliance/Surelog/blob/master/docs/mcp.md",
